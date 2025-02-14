@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from dotenv import load_dotenv
 import os
 import uvicorn
